@@ -1,11 +1,11 @@
-AI, cloud, and product engineering. I like working with people as much as building software.
+AI, cloud, and product engineering. I like talking to people as much as building software.
 
 Previously cloud engineering at Nordcloud (BMW, Finnair) and co-founded Superteam Germany. Now building speech models, real-time voice agents, accessibility tools, and native macOS/iOS apps.
 
 ### Selected repos
-- **[holler](https://github.com/sentiuminc/holler):** Open-source TTS model (6 voices fine-tuned on Qwen3-TTS) and a streaming Apple Silicon engine in Swift and Python.
-- **[relay](https://github.com/what-name/relay):** Sub-second edge voice agent on Cloudflare Workers and Durable Objects.
-- **[pinterest-mcp](https://github.com/what-name/pinterest-mcp):** Pinterest API v5 OAuth 2.0 MCP server on Cloudflare Workers.
+- **[holler](https://github.com/sentiuminc/holler):** Open-source TTS model (6 American English voices on Qwen3-TTS) and a streaming Apple Silicon engine (133 ms to first audio, 2.2x real-time, ~6x sooner than stock mlx-audio).
+- **[relay](https://github.com/what-name/relay):** Live browser voice AI on Cloudflare Durable Objects (~0.5 s to voice, ~200 ms mid-call web search — [try it live](https://relay.chris-nagy.workers.dev)).
+- **[pinterest-mcp](https://github.com/what-name/pinterest-mcp):** 20-tool Pinterest API v5 OAuth 2.0 MCP server on Cloudflare Workers.
 
 ### Upstream contributions
 - **[basalt](https://github.com/jesdga95/basalt/pull/1465):** Reusing KV-cache checkpoints on cancelled requests in Blackwell LLM serving (#1465)
