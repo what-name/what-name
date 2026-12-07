@@ -9,7 +9,6 @@ Previously cloud engineering at Nordcloud (BMW, Finnair) and co-founded Supertea
 
 ### Upstream contributions
 - **[basalt](https://github.com/jesdga95/basalt/pull/1465):** Reusing KV-cache checkpoints on cancelled requests in Blackwell LLM serving (#1465)
-- **[ml-explore/mlx](https://github.com/ml-explore/mlx/issues/3450):** Traced MLX 0.31.2 allocator crash to root cause (#3450)
 - **[shopify-mcp](https://github.com/GeLi2001/shopify-mcp/pull/9):** Client-credentials OAuth auth flow and product CRUD tools (#9)
 - **[guidepup](https://github.com/guidepup/guidepup/pull/106) & [ownscribe](https://github.com/paberr/ownscribe/pulls?q=is%3Apr+author%3Awhat-name+is%3Amerged):** VoiceOver polling hang fix (#106) and 5 merged macOS ScreenCaptureKit reliability/size PRs
 
