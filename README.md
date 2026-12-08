@@ -4,8 +4,8 @@ Previously cloud engineering at Nordcloud (BMW, Finnair) and co-founded Supertea
 
 ### Selected repos
 - **[holler](https://github.com/sentiuminc/holler):** Open-source TTS model (6 American English voices on Qwen3-TTS) and a streaming Apple Silicon engine (120 ms to first audio, 2.5x real-time on M4 Air, ~6x sooner than stock mlx-audio).
-- **[ivi](https://github.com/what-name/ivi):** Native macOS notch AI agent that sees your screen and controls your Mac (Development Preview).
-- **[i11y](https://github.com/what-name/i11y):** Blind-user AI accessibility agent driving real macOS VoiceOver with zero DOM access, paired with a multi-page Axe static scanner (Development Preview).
+- **[ivi](https://github.com/what-name/ivi):** Native macOS notch AI agent that sees your screen and controls your Mac ([ivi.computer](https://ivi.computer)).
+- **[i11y](https://github.com/what-name/i11y):** Blind-user AI accessibility agent driving real macOS VoiceOver with zero DOM access, paired with a multi-page Axe static scanner.
 - **[relay](https://github.com/what-name/relay):** Live browser voice AI on Cloudflare Durable Objects (~0.5 s to voice, ~200 ms mid-call web search; [try it live](https://relay.nagy.im)).
 - **[pinterest-mcp](https://github.com/what-name/pinterest-mcp):** 19-tool stateless Pinterest API v5 OAuth 2.1 MCP server on Cloudflare Workers.
 
